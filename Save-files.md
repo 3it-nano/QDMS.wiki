@@ -1,4 +1,3 @@
-# Save files
 The file system use is CPickle which is fast, small and support natively python dictionnary.
 
 ## Save
