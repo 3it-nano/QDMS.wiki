@@ -1,5 +1,3 @@
-# Plots
-
 ## plot_everything
 
 This function plots everything in ```plots```. It creates the folders and saves the plots accordingly.
