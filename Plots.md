@@ -28,37 +28,37 @@ This function plots everything in ```plots```. It creates the folders and saves 
 
 If ```memristor_sim```, ```qd_sim``` or ```pulsed_programming``` are not needed, enter ```None```.
 
-### result
+## result
 Use ```create_result_plot()```.
 
 ![result](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/result.jpg)
 
-### resist
+## resist
 Use ```create_resist_plot()```.
 
 ![result](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/resist.jpg)
 
-### pulsed_programming
+## pulsed_programming
 Use ```create_pulsed_programming_plot()```.
 
 ![pulsed_programming](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/pulsed_programming.jpg)
 
-### amplitude
+## amplitude
 Use ```create_amplitude_plot()```.
 
 ![amplitude](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/amplitude.jpg)
 
-### gaussian
+## gaussian
 Use ```create_gaussian_distribution()```.
 
 ![gaussian](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/gaussian.jpg)
 
-### stability
+## stability
 Use ```create_stability_diagram()```.
 
 ![stability](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/stability.jpg)
 
-### honeycomb
+## honeycomb
 Use ```create_honeycomb_diagram()```.
 
 ![honeycomb](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/honeycomb.jpg)
