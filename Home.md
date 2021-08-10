@@ -1,11 +1,11 @@
 Welcome to the QDMS wiki!
 
-## [Installation](https://github.com/3IT-Nano/QDMS#Installation)
+[Installation](https://github.com/3IT-Nano/QDMS#Installation)
 
-## [Getting started](Getting-started)
+[Getting started](Getting-started)
 
-## [[Classes]]
+[[Classes]]
 
-## [[Plots]]
+[[Plots]]
 
-## [Save files](Save-files)
+[Save files](Save-files)
