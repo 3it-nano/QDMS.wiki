@@ -1,4 +1,4 @@
-#### [Home](https://github.com/Talgarr/TestOfficial#README)
+#### [Installation](https://github.com/3IT-Nano/QDMS#Installation)
 #### [Getting started](Getting-started)
 #### [[Classes]]
 #### [[Plots]]
