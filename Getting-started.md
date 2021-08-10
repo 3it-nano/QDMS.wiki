@@ -1,4 +1,3 @@
-# Getting started
 ## Import
 Once installed, see [Installation](https://github.com/Talgarr/TestOfficial#Installation), you can import it to your code. QDMemristorSimulation is the main module, HelperFunction contains cutting function and path based on the current time. 
 
