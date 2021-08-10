@@ -1,10 +1,10 @@
 Welcome to the QDMS wiki!
 
-[Installation](https://github.com/3IT-Nano/QDMS#Installation)
+To install the library, see [Installation](https://github.com/3IT-Nano/QDMS#Installation).
 
 [Getting started](Getting-started)
 
-[[Classes]]
+To see all classes, parameters and functionality, see [[Classes]].
 
 [[Plots]]
 
