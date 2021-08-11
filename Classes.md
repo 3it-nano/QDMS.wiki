@@ -123,7 +123,7 @@ Once the object is created and parameters are set, use the ```simulate``` class 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | voltages | list of float | Contains the voltages (V) from the memristor simulation. |
-| n_dots | int | Number of dots. Accepted : 1 or 2 |
+| n_dots | int | Number of dots. For now, only 2 is accepted. |
 | T | float | Temperature (K). |
 | Cm | float | Ratio of the cross capacitance. |
 | parameter_model<sup>1</sup> | string | Parameter model set Cg1, Cg2, CL and CR according to existing quantum dots. UNSW is the default. |
