@@ -94,12 +94,12 @@ Once the object is created and parameters are set, use the ```simulate``` class 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | memristor_simulation | MemristorSimulation | The memristor simulation object. |
-| max_voltage | float | The max voltage (V) of a pulse. If 0, no limit is apply.|
+| max_voltage | float | The max voltage (V) of a pulse. If 0, no limit is applied.|
 | pulse_algorithm<sup>1</sup> | string | The pulse algorithm use. Those are the available choices. Default is 'fabien'.|
-| tolerance | float | The value around the target resistance accepted as the resistance. Smaller the value is, slower the pulsed programming is, but more precise it is. |
+| tolerance | float | The value around the target resistance accepted as the resistance. The smaller the value is, the slower the pulsed programming is, but the more precise it is. |
 | is_relative_tolerance | bool | If true, the value of tolerance is in percentage. If false, it is absolute in *Ohm*. |
-| variance_write | float | Add variability on the writing in percentage. The value input is the variance of a normal curve. Values are taken from it and apply as percentage on each writing. E.g. 0.01 will create a normal curve between about ±3%. |
-| number_of_reading | int | The number of correct value read before passing to the next state. |
+| variance_write | float | Add variability on the writing pulses. The value input is the variance of a normal curve. Values are taken from it and apply as a percentage on each writing. E.g. 0.01 will create a normal curve between about ±3%. |
+| number_of_reading | int | The number of correct values read before passing to the next state. |
 | max_pulse | int | The maximum number of pulses. Default is 20'000.|
 | plot_memristor | int | The memristor monitored for the plot. |
 
@@ -111,10 +111,13 @@ Once the object is created and parameters are set, use the ```simulate``` class 
 
 &nbsp;&nbsp;&nbsp;'log' : Use a log_convergence() from [Multi-level resistance switching and random telegraph noise analysis of nitride based memristors](https://arxiv.org/abs/2103.09931)
 
-&nbsp;&nbsp;&nbsp;'simple' : Use simple_convergence(), which is deprecated.
-
 ### simulate()
-Once the object is created and parameters are set, use the ```simulate``` class method to do the simulation. Some values will be output in ```self.graph_resistance``` and ```self.graph_voltages``` for the plots.
+Once the object is created and parameters are set, use the ```simulate``` class method to do the simulation. Some values will be output in ```self.graph_resistance``` and ```self.graph_voltages``` for the plots. 
+
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| voltages_target | dict | dict with keys as voltage and package as a list of target resistance |
+| precision| list of list| To get a good precision on the target voltage, tuning is required. These parameters will tune two times, once with a 'fabien' algorithm and once with a much slower version of fabien_convergence(). It follows this pattern, where macro_tune and fine_tune represents the tolerance: [[macro_tune, is_relative_variability], [fine_tune, is_relative_variability]]. If None, then it won't balance. If the value is 0 then it won't balance. |
 
 ## QDSimulation
 | Parameter | Type | Description |
