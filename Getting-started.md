@@ -60,7 +60,7 @@ qdms.Log.compressed_pickle(qdms.HelperFunction.path, memristor_sim)
 ```
 
 ## Plot
-Many plots exist and can all be called at once with plot_everything(). See [[Plots]].
+Many plots exist and can all be called at once with plot_everything(). See [[Plots]]. qdms.HelperFunction.path is a path based on the date and time.
 
 ```python
 qdms.Plot.plot_everything(memristor_sim, qd_sim, pulsed_programming, directory_name=qdms.HelperFunction.path)
