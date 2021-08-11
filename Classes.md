@@ -120,10 +120,13 @@ Once the object is created and parameters are set, use the ```simulate``` class 
 | precision| list of list| To get a good precision on the target voltage, tuning is required. These parameters will tune two times, once with a 'fabien' algorithm and once with a much slower version of fabien_convergence(). It follows this pattern, where macro_tune and fine_tune represents the tolerance: ```[[macro_tune, is_relative_variability], [fine_tune, is_relative_variability]]```. If None, then it won't tune. If the value is 0 then it won't tune. |
 
 ## QDSimulation
+
+For now, the only number of dots supported is 2.
+
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
-| voltages | list of float | Contains the voltages (V) from the memristor simulation. |
-| n_dots | int | Number of dots. For now, only 2 is accepted. |
+| voltages_x| list of float | Contains the voltages (V) for the x axis. |
+| voltages_y| list of float | Contains the voltages (V) for the y axis. |
 | T | float | Temperature (K). |
 | Cm | float | Ratio of the cross capacitance. |
 | parameter_model<sup>1</sup> | string | Parameter model set Cg1, Cg2, CL and CR according to existing quantum dots. UNSW is the default. |
