@@ -1,5 +1,5 @@
 ## Import
-Once installed, see [Installation](https://github.com/3it-nano/QDMS#Installation), you can import it to your code. QDMemristorSimulation is the main module, HelperFunction contains cutting function and path based on the current time. 
+Once installed, see [Installation](https://github.com/3it-nano/QDMS#Installation), you can import it to your code. qdms is the main module, HelperFunction contains cutting function and path based on the current time. 
 
 ```python
 import qdms
