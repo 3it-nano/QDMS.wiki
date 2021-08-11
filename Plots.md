@@ -7,10 +7,11 @@ This function plots everything in ```plots```. It creates the folders and saves 
 | memristor_sim | MemristorSimulation | The memristor simulation. |
 | qd_sim | QDSimulation | The quantum dot simulation. |
 | pulsed_programming | PulsedProgramming | The pulsed programming. |
-| directory_name | string | The directory name where the plots will be save. If None, will show the plots instead. |
+| directory_name | string | The directory name where the plots will be saved. If None will show the plots instead. |
 | plots<sup>1<sup> | list of string | This list contains the plots to output. By default, it contains all the plots. |
-| verbose | bool | Output in console the timer of the plots. |
-| file_output | bool | If true, output the values of the graph in a file. |
+| number_iteration| int | The number of iteration consider in the pulsed programming plot. |
+| verbose | bool | Output in the console the timer of the plots. |
+| dpi| int | Number of dpi when saving plot. |
 
 <sup>1</sup>&nbsp;'result' : Plot the voltage as a function of resistance.
 
