@@ -60,13 +60,13 @@ qdms.Log.compressed_pickle(qdms.HelperFunction.path, memristor_sim)
 ```
 
 ## Plot
-Plot everything, see [[Plots]].
+Many plots exist and can all be called at once with plot_everything(). See [[Plots]].
 
 ```python
 qdms.Plot.plot_everything(memristor_sim, qd_sim, pulsed_programming, directory_name=qdms.HelperFunction.path)
 ```
 
-## Full script exemple
+## Full script example
 ```python
 import qdms
 
