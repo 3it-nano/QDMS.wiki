@@ -37,7 +37,7 @@ algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=False)
 ![algorithm](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/algorithm.png)
 
 ## Pulsed programming
-We create a pulsed programming object from a memristor simulation. There is many parameters to set, see [Pulsed programming](Classes#PulsedProgramming). Then, call the simulate() method which find the different level with pulsed programming.
+We create a pulsed programming object from the values found by the algorithm. There are many parameters to set, see [Pulsed programming](Classes#PulsedProgramming). Then, call the simulate() method which finds the different level with pulsed programming.
 
 ```python
 pulsed_programming = qdms.PulsedProgramming(memristor_sim, tolerance=2, is_relative_tolerance=True)
