@@ -16,9 +16,11 @@ Data driven is a model based on [*A Data-Driven Verilog-A ReRAM Model*](https://
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | g | float | Current conductance (S) |
-| is_variability_on | bool | Activate the variability on the memristor. |
-| variability_a | float | Slope of the variability function |
-| variability_b | float | Where the function intercept the y axis |
+| is_variability_on<sup>1<sup> | bool | Activate the variability on the memristor. |
+| variability_a<sup>1<sup> | float | Slope of the variability function |
+| variability_b<sup>1<sup> | float | Where the function intercept the y axis |
+
+<sup>1<sup> The variability function is consider in percentage.
 
 To get the resistance (Ohm), use read() method.
 
