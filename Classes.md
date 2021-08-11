@@ -27,7 +27,7 @@ Here an exemple of variability values: ![variability]()
 ## Circuit
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
-| memristor_model | Memristor | The memristor object which needs to inherit from Memristor class.|
+| memristor_model | Memristor | The memristor object needs to inherit from the Memristor class.|
 | number_of_memristor<sup>1</sup> | int | The number of memristor contained in the circuit.|
 | gain_resistance<sup>2</sup> | float | Gain of the circuit.|
 | v_in<sup>2</sup>| float | v_in is the voltage in input of the circuit. (V)|
@@ -35,7 +35,17 @@ Here an exemple of variability values: ![variability]()
 | is_new_architecture<sup>1</sup> | bool |  The simulator accept two types of architecture. If false, the old architecture is used, which is based on a voltage divider. The new architecture moves the memristor in the feedback loop of an op-amp.|
 
 <sup>1</sup> number_of_memristor and is_new_architecture have and impact on the maximum and minimum voltage and on the resolution.
-<sup>2</sup> v_in, R_L and gain_resistance have a similar impact: it multiply the maximum and minimum voltage output of the memristor simulation.
+<sup>2</sup> v_in, R_L, and gain_resistance have a similar impact: it multiply the maximum and minimum voltage output of the memristor simulation.
+
+### Architectures
+
+The new architecture, based on an op-amp.
+
+![new architecture](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/new_circuit.png)
+
+The old architecture, based on a voltage divider.
+
+![old architecture](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/old_circuit.png)
 
 ### Classic perfect values
 
