@@ -6,7 +6,7 @@ import qdms
 ```
 
 ## Memristor
-You need a memristor model. The code comes with a few of them and a method to get the parameters for your memristors, see [[Data_Driven parameters]]. In this example, we will use Data_Driven, see [Data_Driven](Classes#Data_Driven).
+You need a memristor model. The code comes with a few of them and a method to get the parameters for your memristors can be found [here](https://eprints.soton.ac.uk/411693/). In this example, we will use Data_Driven, see [Data_Driven](Classes#Data_Driven).
 
 ```python
 memristor = qdms.Data_Driven()
