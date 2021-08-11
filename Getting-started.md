@@ -13,7 +13,7 @@ memristor = qdms.Data_Driven()
 ```
 
 ## Circuit
-We create a circuit object. It is composed from a memristor object and the number of them. The architecture of the circuit, the resistance load, the gain resistance and the input voltage of the circuit can be set, see [Circuit](Classes#Circuit).
+We create a circuit object. It is composed from a number of memristor object. The architecture of the circuit, the resistance load, the gain resistance and the input voltage of the circuit can be set, see [Circuit](Classes#Circuit).
 
 ```python
 circuit = qdms.Circuit(memristor_model=memristor, number_of_memristor=9, is_new_architecture=True, v_in=1e-3, gain_resistance=0, R_L=1)
