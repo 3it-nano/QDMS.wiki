@@ -146,7 +146,7 @@ Once the object is created and parameters are set, use the ```simulate``` class 
 
 ## Algorithm
 
-The algorithm is not a class, but a really useful function. This algorithm finds the closest values from the output memristor simulation to form a vector close to be linear with a specific resolution, a minimum and maximum voltages. It allows something similar to a DC sweep for the quantum dot.
+The algorithm is not a class, but a really useful function. This algorithm finds the closest values from the output memristor simulation to form a vector close to be linear with a specific resolution, a minimum, and maximum voltages. It allows something similar to a DC sweep for the quantum dot stability diagram.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
