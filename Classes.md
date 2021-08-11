@@ -12,7 +12,7 @@ It needs to implement at least one method from Memristor, which is `simulate(sel
 
 ### Data_Driven
 
-Data driven is a model based on [*A Data-Driven Verilog-A ReRAM Model*](https://eprints.soton.ac.uk/411693/). It has the advantage to be relatively easy to be implemented on your memristors following [[Data_Driven_parameters]]. The only parameters other than the one above that isn't a fitting parameter is:
+Data driven is a model based on [*A Data-Driven Verilog-A ReRAM Model*](https://eprints.soton.ac.uk/411693/). It has the advantage to be relatively easy to be implemented on your memristors following the given method. The only parameters other than the one above that isn't a fitting parameter are:
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | g | float | Current conductance (S) |
