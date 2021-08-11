@@ -52,7 +52,7 @@ Use ```qdms.Plot.create_resist_plot()```.
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/resist.jpg" alt="resist" width="400"/>
 
 ## pulsed_programming
-Use ```create_pulsed_programming_plot()```.
+Use ```qdms.Plot.create_pulsed_programming_plot()```.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
@@ -65,7 +65,7 @@ Use ```create_pulsed_programming_plot()```.
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/pulsed_programming.jpg" alt="pulsed_programming" width="400"/>
 
 ## amplitude
-Use ```create_amplitude_plot()```.
+Use ```qdms.Plot.create_amplitude_plot()```.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
@@ -77,7 +77,7 @@ Use ```create_amplitude_plot()```.
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/amplitude.jpg" alt="amplitude" width="400"/>
 
 ## gaussian
-Use ```create_gaussian_distribution()```.
+Use ```qdms.Plot.create_gaussian_distribution()```.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
@@ -88,7 +88,7 @@ Use ```create_gaussian_distribution()```.
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/gaussian.jpg" alt="gaussian" width="400"/>
 
 ## stability
-Use ```create_stability_diagram()```.
+Use ```qdms.Plot.create_stability_diagram()```.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
@@ -99,7 +99,7 @@ Use ```create_stability_diagram()```.
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/stability.jpg" alt="stability" width="400"/>
 
 ## honeycomb
-Use ```create_honeycomb_diagram()```.
+Use ```qdms.Plot.create_honeycomb_diagram()```.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
