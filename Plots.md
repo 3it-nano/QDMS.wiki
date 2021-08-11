@@ -30,36 +30,81 @@ This function plots everything in ```plots```. It creates the folders and saves 
 If ```memristor_sim```, ```qd_sim``` or ```pulsed_programming``` are not needed, enter ```None```.
 
 ## result
-Use ```create_result_plot()```.
+Use ```qdms.Plot.create_result_plot()```.
+
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| memristor_sim | MemristorSimulation | The memristor simulation. |
+| path| string | The path where it will be saved. If None, the plot will be shown. |
+| dpi| int | Number of dpi when saving plot. |
 
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/result.jpg" alt="result" width="400"/>
 
 ## resist
-Use ```create_resist_plot()```.
+Use ```qdms.Plot.create_resist_plot()```.
+
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| memristor_sim | MemristorSimulation | The memristor simulation. |
+| path| string | The path where it will be saved. If None, the plot will be shown. |
+| dpi| int | Number of dpi when saving plot. |
 
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/resist.jpg" alt="resist" width="400"/>
 
 ## pulsed_programming
 Use ```create_pulsed_programming_plot()```.
 
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| pulsed_programming | PulsedProgramming | The pulsed programming object. |
+| path | string | The path where it will be saved. If None, the plot will be shown. |
+| dpi | int | Number of dpi when saving plot. |
+| number_iteration | int | The number of iteration consider in the pulsed programming plot. |
+| is_annotation | int | If True, add resistance state in red |
+
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/pulsed_programming.jpg" alt="pulsed_programming" width="400"/>
 
 ## amplitude
 Use ```create_amplitude_plot()```.
+
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| pulsed_programming | PulsedProgramming | The pulsed programming object. |
+| path | string | The path where it will be saved. If None, the plot will be shown. |
+| dpi | int | Number of dpi when saving plot. |
+| number_iteration | int | The number of iteration consider in the pulsed programming plot. |
 
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/amplitude.jpg" alt="amplitude" width="400"/>
 
 ## gaussian
 Use ```create_gaussian_distribution()```.
 
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| pulsed_programming | PulsedProgramming | The pulsed programming object. |
+| path | string | The path where it will be saved. If None, the plot will be shown. |
+| dpi | int | Number of dpi when saving plot. |
+
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/gaussian.jpg" alt="gaussian" width="400"/>
 
 ## stability
 Use ```create_stability_diagram()```.
 
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| qd_simulation| QDSimulation | The quantum dot object. |
+| path | string | The path where it will be saved. If None, the plot will be shown. |
+| dpi | int | Number of dpi when saving plot. |
+
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/stability.jpg" alt="stability" width="400"/>
 
 ## honeycomb
 Use ```create_honeycomb_diagram()```.
+
+| Parameter | Type | Description |
+| ----------- | ----------- | ----------- |
+| qd_simulation| QDSimulation | The quantum dot object. |
+| path | string | The path where it will be saved. If None, the plot will be shown. |
+| dpi | int | Number of dpi when saving plot. |
 
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/honeycomb.jpg" alt="honeycomb" width="400"/>
