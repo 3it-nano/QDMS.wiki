@@ -68,15 +68,15 @@ Parameters depending on the architecture.
 | ----------- | ----------- | ----------- |
 | circuit | Circuit | The circuit object. |
 | nb_states | int | The number of states. |
-| distribution_type<sup>1</sup> | string | The distribution type changes the target resistance for each memristor. It's a really efficient way to get a better resolution. |
+| distribution_type<sup>1</sup> | string | The distribution type changes the target resistance for each memristor. It's a really efficient way to get a better resolution with fewer states, but it's much slower than linear. |
 | is_using_conductance | bool | If true, the distribution of the resistance used will be found with conductance instead of resistance. Linear distribution will therefore be non-linear. |
-| verbose | bool | If true, the simulation will output parameter description and timer on how much time left to the simulation.|
+| verbose | bool | If true, the simulation will output parameter description and timer on how much time is left to the simulation.|
 
 
 | Output | Type | Description |
 | ----------- | ----------- | ----------- |
 | voltages_memristor | dict | Dictionary where the key is the voltage output and the package is the resistance value of each memristor |
-| list_resistance | list of list of float | Contains the targets resistance (Ohm). |
+| list_resistance | list of list of float | Contains the targeted resistances (Ohm). |
 
 <sup>1</sup>&nbsp;'linear' : Every memristor has the same target value.
 
