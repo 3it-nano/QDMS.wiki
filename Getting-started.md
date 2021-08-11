@@ -28,7 +28,7 @@ memristor_sim.simulate()
 ```
 
 ## Algorithm
-From the memristor simulation, this algorithm will find the closest values to the one entered which is a resolution, a minimum and maximum voltage ask when launched. See [[Algorithm]].
+From the memristor simulation, this algorithm will find the closest values to the one entered which is a resolution, a minimum and maximum voltage ask when launched. See [Algorithm](https://github.com/3it-nano/QDMS/wiki/Classes#algorithm).
 
 ```python
 algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=False)
