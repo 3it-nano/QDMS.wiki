@@ -87,7 +87,7 @@ Parameters depending on the architecture.
 <img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/full_spread.png" alt="Full spread" width="400" />
 
 ### simulate()
-Once the object is created and parameters are set, use the ```simulate``` class method to do the simulation. The output will be in ```self.voltages```.
+Once the object is created and parameters are set, use the ```simulate``` class method to launch the simulation. The output will be in ```self.voltages_memristor```.
 
 ## PulsedProgramming
 
