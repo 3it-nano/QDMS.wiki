@@ -80,15 +80,11 @@ Parameters depending on the architecture.
 
 <sup>1</sup>&nbsp;'linear' : Every memristor has the same target value.
 
-<img src="https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/linear.png" alt="Linear" width="400"/>
-
-&nbsp;&nbsp;&nbsp;'half_spread' : Only for number of memristor that are perfect squares. Physically, it represents a different value for every line in a crossbar.
-
-<img src="https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/half_spread.png" alt="Half spread" width="400"/>
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/linear.png" alt="Linear" width="400"/>
 
 &nbsp;&nbsp;&nbsp;'full_spread' : Every memristor has different target values.
 
-<img src="https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/full_spread.png" alt="Full spread" width="400" />
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/full_spread.png" alt="Full spread" width="400" />
 
 ### simulate()
 Once the object is created and parameters are set, use the ```simulate``` class method to do the simulation. The output will be in ```self.voltages```.
