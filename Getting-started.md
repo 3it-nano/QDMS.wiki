@@ -1,5 +1,5 @@
 ## Import
-Once installed, see [Installation](https://github.com/Talgarr/TestOfficial#Installation), you can import it to your code. QDMemristorSimulation is the main module, HelperFunction contains cutting function and path based on the current time. 
+Once installed, see [Installation](https://github.com/3it-nano/QDMS#Installation), you can import it to your code. QDMemristorSimulation is the main module, HelperFunction contains cutting function and path based on the current time. 
 
 ```python
 import qdms
@@ -34,7 +34,7 @@ From the memristor simulation, this algorithm will find the closest values to th
 algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=False)
 ```
 
-![algorithm](https://github.com/Talgarr/TestOfficial/blob/main/RessourceWiki/algorithm.jpg)
+![algorithm](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/algorithm.jpg)
 
 ## Pulsed programming
 We create a pulsed programming object from a memristor simulation. There is many parameters to set, see [Pulsed programming](Classes#PulsedProgramming). Then, call the simulate() method which find the different level with pulsed programming.
