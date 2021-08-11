@@ -1,4 +1,4 @@
-The file system use is CPickle which is fast, small and support natively python dictionnary.
+The file system used is CPickle which is fast, small, and natively support python dictionary.
 
 ## Save
 
