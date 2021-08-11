@@ -21,7 +21,9 @@ Data driven is a model based on [*A Data-Driven Verilog-A ReRAM Model*](https://
 | variability_b | float | Where the function intercept the y axis |
 
 To get the resistance (Ohm), use read() method.
+
 To simulate a pulse use simulate() method.
+
 Here an exemple of variability values: 
 
 ![variability](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/variability.png)
