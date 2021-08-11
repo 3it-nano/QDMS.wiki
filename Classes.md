@@ -28,7 +28,7 @@ To simulate a pulse use simulate() method.
 
 Here an exemple of variability values: 
 
-![variability](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/variability.png)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/variability.png" alt="variability" width="400"/>
 
 ## Circuit
 | Parameter | Type | Description |
