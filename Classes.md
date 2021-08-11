@@ -144,8 +144,6 @@ For now, the only number of dots supported is 2.
 
 &nbsp;&nbsp;&nbsp;'[UCL](https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.010353)' : x = y = (0, 0.95) V
 
-To change the parameter_model, use ```set_parameter_model(parameter_model)```.
-
 ### simulate()
 
 Once the object is created and parameters are set, use the ```simulate``` class method to do the simulation. The output will be in ```self.stability_diagram```.
