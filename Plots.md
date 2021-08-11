@@ -32,34 +32,34 @@ If ```memristor_sim```, ```qd_sim``` or ```pulsed_programming``` are not needed,
 ## result
 Use ```create_result_plot()```.
 
-![result](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/result.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/result.jpg" alt="result" width="400"/>
 
 ## resist
 Use ```create_resist_plot()```.
 
-![result](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/resist.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/resist.jpg" alt="resist" width="400"/>
 
 ## pulsed_programming
 Use ```create_pulsed_programming_plot()```.
 
-![pulsed_programming](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/pulsed_programming.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/pulsed_programming.jpg" alt="pulsed_programming" width="400"/>
 
 ## amplitude
 Use ```create_amplitude_plot()```.
 
-![amplitude](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/amplitude.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/amplitude.jpg" alt="amplitude" width="400"/>
 
 ## gaussian
 Use ```create_gaussian_distribution()```.
 
-![gaussian](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/gaussian.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/gaussian.jpg" alt="gaussian" width="400"/>
 
 ## stability
 Use ```create_stability_diagram()```.
 
-![stability](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/stability.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/stability.jpg" alt="stability" width="400"/>
 
 ## honeycomb
 Use ```create_honeycomb_diagram()```.
 
-![honeycomb](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/honeycomb.jpg)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/honeycomb.jpg" alt="honeycomb" width="400"/>
