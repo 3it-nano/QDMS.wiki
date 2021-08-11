@@ -117,7 +117,7 @@ Once the object is created and parameters are set, use the ```simulate``` class 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | voltages_target | dict | dict with keys as voltage and package as a list of target resistance |
-| precision| list of list| To get a good precision on the target voltage, tuning is required. These parameters will tune two times, once with a 'fabien' algorithm and once with a much slower version of fabien_convergence(). It follows this pattern, where macro_tune and fine_tune represents the tolerance: [[macro_tune, is_relative_variability], [fine_tune, is_relative_variability]]. If None, then it won't balance. If the value is 0 then it won't balance. |
+| precision| list of list| To get a good precision on the target voltage, tuning is required. These parameters will tune two times, once with a 'fabien' algorithm and once with a much slower version of fabien_convergence(). It follows this pattern, where macro_tune and fine_tune represents the tolerance: ```[[macro_tune, is_relative_variability], [fine_tune, is_relative_variability]]```. If None, then it won't tune. If the value is 0 then it won't tune. |
 
 ## QDSimulation
 | Parameter | Type | Description |
