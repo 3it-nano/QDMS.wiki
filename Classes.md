@@ -47,11 +47,11 @@ Here an exemple of variability values:
 
 The new architecture, based on an op-amp.
 
-![new architecture](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/new_circuit.png)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/new_circuit.png" alt="old architecture" width="400"/>
 
 The old architecture, based on a voltage divider.
 
-![old architecture](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/old_circuit.png)
+<img src="https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/old_circuit.png" alt="old architecture" width="400"/>
 
 ### Classic perfect values
 
