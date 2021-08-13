@@ -40,7 +40,7 @@ algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=True)
 We create a pulsed programming object from the memristor simulation. There are many parameters to set, see [Pulsed programming](Classes#PulsedProgramming). Then, call the simulate() method which finds the different levels from the values in the algorithm with pulsed programming.
 
 ```python
-pulsed_programming = qdms.PulsedProgramming(memristor_sim, tolerance=2, is_relative_tolerance=True)
+pulsed_programming = qdms.PulsedProgramming(memristor_sim, tolerance=2, is_relative_tolerance=True, verbose=True)
 voltages_target = pulsed_programming.simulate(algorithm, [[50, False], [20, False]])
 ```
 
@@ -79,7 +79,7 @@ memristor_sim.simulate()
 
 algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=True)
 
-pulsed_programming = qdms.PulsedProgramming(memristor_sim, tolerance=2, is_relative_tolerance=True)
+pulsed_programming = qdms.PulsedProgramming(memristor_sim, tolerance=2, is_relative_tolerance=True, verbose=True)
 voltages_target = pulsed_programming.simulate(algorithm, [[50, False], [20, False]])
 
 qd_sim = qdms.QDSimulation(list(voltages_target.keys()), list(voltages_target.keys()))
