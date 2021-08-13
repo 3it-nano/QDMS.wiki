@@ -56,7 +56,7 @@ qd_sim.simulate()
 Save objects for post-processing, see [[Save files]]. In the directory where you’re running this script, create a folder name Simulation. By default, the path is a folder based on the time and date in the Simulation directory.
 
 ```python
-qdms.Log.compressed_pickle(qdms.HelperFunction.path, memristor_sim)
+qdms.Log.compressed_pickle(qdms.HelperFunction.path, pulsed_programming)
 ```
 
 ## Plot
@@ -85,7 +85,7 @@ voltages_target = pulsed_programming.simulate(algorithm, [[50, False], [20, Fals
 qd_sim = qdms.QDSimulation(list(voltages_target.keys()), list(voltages_target.keys()))
 qd_sim.simulate()
 
-qdms.Log.compressed_pickle(qdms.HelperFunction.path, memristor_sim)
+qdms.Log.compressed_pickle(qdms.HelperFunction.path, pulsed_programming)
 
 qdms.Plot.plot_everything(memristor_sim, qd_sim, pulsed_programming, directory_name=qdms.HelperFunction.path)
 ```
