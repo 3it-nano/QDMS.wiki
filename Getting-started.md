@@ -53,7 +53,7 @@ qd_sim.simulate()
 ```
 
 ## Save
-Save everything, see [[Save files]]. In the directory where you’re running this script, create a folder name Simulation. By default, the path is a folder based on the time and date in the Simulation directory.
+Save objects for post-processing, see [[Save files]]. In the directory where you’re running this script, create a folder name Simulation. By default, the path is a folder based on the time and date in the Simulation directory.
 
 ```python
 qdms.Log.compressed_pickle(qdms.HelperFunction.path, memristor_sim)
