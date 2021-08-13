@@ -20,7 +20,7 @@ circuit = qdms.Circuit(memristor_model=memristor, number_of_memristor=9, is_new_
 ```
 
 ## Memristor simulation
-We create a memristor simulation object from an algorithm, see [Memristor simulation](Classes#MemristorSimulation). Then, call the simulate() method to output all possible voltages from the configuration.
+We create a memristor simulation object from a circuit, see [Memristor simulation](Classes#MemristorSimulation). Then, call the simulate() method to output all possible voltages from the configuration.
 
 ```python
 memristor_sim = qdms.MemristorSimulation(circuit, 5, distribution_type='full_spread', verbose=True)
