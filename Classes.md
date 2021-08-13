@@ -1,4 +1,4 @@
-## Memristor Model
+## Memristor
 
 The simulator need a memristor model to work. A memristor model is a class that inherited from Memristor class in MemristorModel directory. Therefore, it needs to have at least three parameters:
 | Parameter | Type | Description |
