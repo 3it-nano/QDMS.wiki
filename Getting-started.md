@@ -31,7 +31,7 @@ memristor_sim.simulate()
 From the memristor simulation, this algorithm will find the closest values to the one entered which is a resolution, a minimum and maximum voltage ask when launched. See [Algorithm](https://github.com/3it-nano/QDMS/wiki/Classes#algorithm).
 
 ```python
-algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=False)
+algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=True)
 ```
 
 ![algorithm](https://github.com/3it-nano/QDMS/blob/main/RessourceWiki/algorithm.png)
@@ -77,7 +77,7 @@ circuit = qdms.Circuit(memristor_model=memristor, number_of_memristor=9, is_new_
 memristor_sim = qdms.MemristorSimulation(circuit, 5, distribution_type='full_spread', verbose=True)
 memristor_sim.simulate()
 
-algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=False)
+algorithm = qdms.algorithm(0.0001, memristor_sim, verbose=True)
 
 pulsed_programming = qdms.PulsedProgramming(memristor_sim, tolerance=2, is_relative_tolerance=True)
 voltages_target = pulsed_programming.simulate(algorithm, [[50, False], [20, False]])
